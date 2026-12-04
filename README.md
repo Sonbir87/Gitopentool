@@ -1,427 +1,276 @@
-# ✨ SONBIR KUMAR | ENGINEERING PORTFOLIO
+
+# 👋 Hi, I'm Sonbir Kumar
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/ENGINEERING-PORTFOLIO-C9A646?style=for-the-badge&labelColor=101827"/>
-<img src="https://img.shields.io/badge/AZURE-CLOUD-263F62?style=for-the-badge&logo=microsoftazure&logoColor=F5D27A"/>
-<img src="https://img.shields.io/badge/ENDPOINT-MANAGEMENT-176B70?style=for-the-badge&logo=microsoftintune&logoColor=white"/>
-<img src="https://img.shields.io/badge/AUTOMATION-POWERSHELL-49386D?style=for-the-badge&logo=powershell&logoColor=white"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF9E9,20:19B8E8,45:16C9BD,70:7442C8,85:FF856C,100:F5C66A&height=230&section=header&text=SONBIR%20KUMAR&fontSize=55&fontColor=071A3D&animation=fadeIn&fontAlignY=38&desc=Endpoint%20Operations%20%26%20Experience%20Engineer&descSize=19&descColor=071A3D&descAlignY=65"/>
 
-# SONBIR KUMAR
+### Microsoft Intune | Microsoft 365 | Jamf Pro | Windows Autopilot
 
-### Endpoint Operations & Experience Engineer
+**Endpoint Management • MDM/MAM • MECM • AVD • 1E DEX • PowerShell Automation**
 
-**Azure Cloud | Microsoft Intune | Jamf Pro | PowerShell | Endpoint Security**
+*Engineering smarter, secure and automated enterprise IT environments.*
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-C9A646?style=for-the-badge&logo=linkedin&logoColor=101827)](https://www.linkedin.com/in/sonbir87/)
-[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-101827?style=for-the-badge&logo=github&logoColor=F5D27A)](https://github.com/Sonbir87)
+<a href="https://github.com/Sonbir87">
+<img src="https://img.shields.io/badge/GitHub-Sonbir87-071A3D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://learn.microsoft.com/en-us/mem/intune/">
+<img src="https://img.shields.io/badge/Microsoft-Intune-16AFA9?style=for-the-badge&logo=microsoft&logoColor=white"/>
+</a>
+<a href="https://www.jamf.com/">
+<img src="https://img.shields.io/badge/Jamf-Pro-7442C8?style=for-the-badge&logo=jamf&logoColor=white"/>
+</a>
+<a href="https://learn.microsoft.com/en-us/powershell/">
+<img src="https://img.shields.io/badge/PowerShell-Automation-168ACB?style=for-the-badge&logo=powershell&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-<!-- ABOUT ME - EXPANDED PREMIUM GOLD PANEL -->
+<div align="center">
 
-<table width="100%" border="1" cellpadding="30" cellspacing="0">
-<tr>
-<td width="100%" bgcolor="#C9A646" align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:16C9BD,25:19B8E8,50:7442C8,75:FF856C,100:F5C66A&height=7"/>
 
-<h1>👨‍💻 ABOUT ME</h1>
+</div>
 
-<h3>Endpoint Operations & Experience Engineer</h3>
+## 👨‍💻 Professional Profile
 
-<p>
-<b>13+ Years of IT Experience | Cloud Engineering | Modern Workplace | Endpoint Management</b>
-</p>
+I'm an **Endpoint Operations & Experience Engineer** with **13 years of IT infrastructure and endpoint operations experience**, specializing in enterprise endpoint management, modern workplace engineering, automation and digital employee experience.
 
-<hr/>
+My technical expertise covers Microsoft Intune, Microsoft 365, Jamf Pro, Windows Autopilot, MECM, Microsoft Entra ID, 1E DEX and enterprise endpoint security.
 
-<p align="left">
-I am an <b>Endpoint Operations & Experience Engineer</b> with 13+ years of experience in enterprise IT operations, modern endpoint management, cloud technologies, automation, and endpoint security.
-</p>
+I focus on designing, managing, securing and optimizing enterprise endpoint environments across Windows, macOS, iOS and Android.
 
-<p align="left">
-I specialize in designing, managing, troubleshooting, and optimizing enterprise endpoint environments across Windows and macOS platforms. My experience includes Microsoft Intune, Microsoft Azure, Microsoft 365, Jamf Pro, Windows Autopilot, MECM/MDM, PowerShell, and Microsoft Graph API.
-</p>
+### 💡 My Engineering Approach
 
-<p align="left">
-I am passionate about building secure, scalable, automated, and user-centric IT solutions through proactive monitoring, intelligent remediation, operational optimization, and continuous improvement.
-</p>
-
-<hr/>
-
-<h2>⭐ CORE EXPERTISE</h2>
-
-<table width="100%" cellpadding="18" cellspacing="8">
-<tr>
-<td bgcolor="#263F62" align="center" width="50%">
-<h2>☁️ AZURE CLOUD</h2>
-<p><b>Cloud Engineering</b></p>
-Microsoft Azure<br/>
-Microsoft Entra ID<br/>
-Azure Virtual Desktop<br/>
-Microsoft 365<br/>
-Cloud Administration
-</td>
-<td bgcolor="#176B70" align="center" width="50%">
-<h2>💻 ENDPOINT MANAGEMENT</h2>
-<p><b>Modern Device Management</b></p>
-Microsoft Intune<br/>
-Jamf Pro<br/>
-Windows Autopilot<br/>
-MECM / MDM<br/>
-Windows & macOS
-</td>
-</tr>
-<tr>
-<td bgcolor="#49386D" align="center" width="50%">
-<h2>⚙️ AUTOMATION</h2>
-<p><b>Automation Engineering</b></p>
-PowerShell Scripting<br/>
-Microsoft Graph API<br/>
-Proactive Remediation<br/>
-IT Operations Automation<br/>
-Inventory & Reporting
-</td>
-<td bgcolor="#344D40" align="center" width="50%">
-<h2>🛡️ SECURITY & DEX</h2>
-<p><b>Digital Employee Experience</b></p>
-Microsoft Defender<br/>
-Endpoint Compliance<br/>
-1E DEX / Tachyon<br/>
-Endpoint Health Monitoring<br/>
-Security Automation
-</td>
-</tr>
-</table>
-
-<hr/>
-
-<h2>🎯 MY ENGINEERING PHILOSOPHY</h2>
-
-<h2>LEARN · DESIGN · AUTOMATE · OPTIMIZE · SECURE</h2>
-
-</td>
-</tr>
-</table>
+- Automate repetitive IT operations using PowerShell.
+- Improve endpoint performance and reliability.
+- Strengthen device security and compliance.
+- Simplify enterprise device management.
+- Optimize application deployment and patch management.
+- Implement proactive endpoint monitoring and remediation.
+- Enable better digital employee experiences.
 
 ---
 
-# 🏆 ENGINEERING DASHBOARD
-
-<table width="100%" cellpadding="20" cellspacing="8">
-<tr>
-<td bgcolor="#263F62" width="50%" align="center">
-<h2>☁️ AZURE CLOUD</h2>
-<b>Cloud Engineering</b><br/><br/>
-Microsoft Azure<br/>
-Microsoft Entra ID<br/>
-Azure Virtual Desktop<br/>
-Microsoft 365<br/>
-Cloud Administration
-</td>
-<td bgcolor="#176B70" width="50%" align="center">
-<h2>💻 ENDPOINT MANAGEMENT</h2>
-<b>Modern Device Management</b><br/><br/>
-Microsoft Intune<br/>
-Jamf Pro<br/>
-Windows Autopilot<br/>
-MECM / MDM<br/>
-Windows & macOS
-</td>
-</tr>
-<tr>
-<td bgcolor="#49386D" align="center">
-<h2>⚙️ AUTOMATION</h2>
-<b>Automation Engineering</b><br/><br/>
-PowerShell<br/>
-Microsoft Graph API<br/>
-Proactive Remediation<br/>
-IT Operations Automation<br/>
-Reporting & Inventory
-</td>
-<td bgcolor="#344D40" align="center">
-<h2>🛡️ SECURITY & DEX</h2>
-<b>Digital Employee Experience</b><br/><br/>
-Microsoft Defender<br/>
-Endpoint Compliance<br/>
-1E DEX / Tachyon<br/>
-Endpoint Health Monitoring<br/>
-Security Automation
-</td>
-</tr>
-</table>
-
----
-
-# 🔭 CURRENTLY WORKING ON
-
-<table width="100%" border="1" cellpadding="22" cellspacing="0">
-<tr>
-<td bgcolor="#E8D8A7">
-
-- Enterprise endpoint management using Microsoft Intune and Jamf Pro.
-- Windows 11, macOS, and modern device management solutions.
-- PowerShell automation and Microsoft Graph API integrations.
-- Endpoint health monitoring and proactive remediation using 1E DEX / Tachyon.
-- Improving endpoint security, compliance, and digital employee experience.
-- Azure cloud administration and Microsoft 365 ecosystem.
-
-</td>
-</tr>
-</table>
-
-# 🤝 LOOKING TO COLLABORATE ON
-
-<table width="100%" border="1" cellpadding="22" cellspacing="0">
-<tr>
-<td bgcolor="#D5E5DF">
-
-- Microsoft Intune and enterprise endpoint management projects.
-- Azure cloud administration and modern workplace solutions.
-- PowerShell scripting and automation projects.
-- Microsoft Graph API integrations and reporting.
-- Jamf Pro and macOS management solutions.
-- Endpoint security and proactive IT operations.
-
-</td>
-</tr>
-</table>
-
-# 🆘 LOOKING FOR HELP WITH
-
-<table width="100%" border="1" cellpadding="22" cellspacing="0">
-<tr>
-<td bgcolor="#E4D9F1">
-
-- Advanced Azure cloud architecture and automation.
-- Microsoft Graph API best practices and integrations.
-- Advanced Intune and cross-platform endpoint management.
-- Azure security and Microsoft Entra ID.
-- Improving automation, monitoring, and digital employee experience.
-
-</td>
-</tr>
-</table>
-
-# 🌱 CURRENTLY LEARNING
-
-<table width="100%" border="1" cellpadding="22" cellspacing="0">
-<tr>
-<td bgcolor="#D9E6F3">
-
-- Advanced Microsoft Azure services and cloud architecture.
-- Azure security and Microsoft Entra ID.
-- Advanced PowerShell and Microsoft Graph automation.
-- Modern endpoint security and cloud management.
-- Advanced Azure Virtual Desktop capabilities.
-
-</td>
-</tr>
-</table>
-
-# 💬 ASK ME ABOUT
-
-<table width="100%" border="1" cellpadding="22" cellspacing="0">
-<tr>
-<td bgcolor="#E8D8A7">
-
-- Microsoft Intune (MDM / MAM) and Windows Autopilot.
-- Jamf Pro and macOS management.
-- PowerShell scripting and automation.
-- Microsoft Azure, Entra ID, and Microsoft 365.
-- MECM / Configuration Manager and endpoint management.
-- Microsoft Defender, endpoint security, and compliance.
-- 1E DEX / Tachyon and proactive remediation.
-- Microsoft Graph API and Intune reporting.
-- Windows troubleshooting and application deployment.
-
-</td>
-</tr>
-</table>
-
----
-
-# 💻 TECHNOLOGY STACK
-
-<table width="100%" cellpadding="22" cellspacing="8">
-<tr>
-<td align="center" bgcolor="#263F62" width="50%">
-
-### ☁️ CLOUD & IDENTITY
-
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Entra_ID-6264A7?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure_Virtual_Desktop-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
-
-</td>
-<td align="center" bgcolor="#176B70" width="50%">
-
-### 💻 ENDPOINT MANAGEMENT
-
-<img src="https://img.shields.io/badge/Intune-0078D4?style=for-the-badge&logo=microsoftintune&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jamf_Pro-000000?style=for-the-badge&logo=jamf&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge&logo=windows11&logoColor=white"/>
-<img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white"/>
-<img src="https://img.shields.io/badge/MECM-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td align="center" bgcolor="#49386D">
-
-### ⚙️ AUTOMATION & DEVELOPMENT
-
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
-<img src="https://img.shields.io/badge/Graph_API-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-</td>
-<td align="center" bgcolor="#344D40">
-
-### 🛡️ SECURITY & EXPERIENCE
-
-<img src="https://img.shields.io/badge/Defender-00A4EF?style=for-the-badge&logo=microsoftdefender&logoColor=white"/>
-<img src="https://img.shields.io/badge/1E_DEX-005A9C?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tachyon-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/Endpoint_Security-008272?style=for-the-badge&logo=microsoftsecurity&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
----
-
-# 🚀 FEATURED PROJECTS
-
-<table width="100%" cellpadding="25" cellspacing="8">
-<tr>
-<td bgcolor="#263F62" width="50%" align="center">
-
-<h2>☁️ AZURE STUDY</h2>
-
-<p>Azure concepts, fundamentals, cloud learning, practical labs, and administration documentation.</p>
-
-[![Azure Study](https://img.shields.io/badge/VIEW_PROJECT-C9A646?style=for-the-badge&logo=github&logoColor=101827)](https://github.com/Sonbir87/Azure-Study)
-
-</td>
-<td bgcolor="#49386D" width="50%" align="center">
-
-<h2>⚙️ POWERSHELL AUTOMATION</h2>
-
-<p>PowerShell scripts, Microsoft Graph automation, endpoint inventory, reporting, and remediation.</p>
-
-[![GitHub Projects](https://img.shields.io/badge/EXPLORE_PROJECTS-C9A646?style=for-the-badge&logo=github&logoColor=101827)](https://github.com/Sonbir87?tab=repositories)
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#176B70" align="center">
-
-<h2>💻 ENDPOINT MANAGEMENT</h2>
-
-<p>Intune, Jamf Pro, Windows Autopilot, application deployment, and device compliance.</p>
-
-</td>
-<td bgcolor="#344D40" align="center">
-
-<h2>🛡️ ENDPOINT HEALTH & SECURITY</h2>
-
-<p>1E DEX / Tachyon, proactive monitoring, application health, and endpoint security.</p>
-
-</td>
-</tr>
-</table>
-
----
-
-# 📊 GITHUB ANALYTICS
+# 🚀 Engineering Domains
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sonbir87&show_icons=true&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Statistics"/>
+<table>
+<tr>
+<td align="center" width="50%" bgcolor="#E4FAF7">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sonbir87&layout=compact&theme=tokyonight&hide_border=true" width="95%" alt="Top Languages"/>
+<h3>🖥️ 01. Managing Windows with Intune</h3>
 
-<img src="https://streak-stats.demolab.com?user=Sonbir87&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Streak"/>
+<img src="https://img.shields.io/badge/WINDOWS%20%26%20INTUNE-16AFA9?style=for-the-badge&logo=microsoft&logoColor=white"/>
+
+<br/><br/>
+
+- Windows Autopilot and Enrollment
+- Device Configuration Profiles
+- Compliance Policies
+- Windows Update Rings
+- Feature Updates Management
+- Application Deployment
+- Assignment Filters
+- Device Restrictions
+- Administrative Templates
+- Delivery Optimization
+- Windows LAPS
+- Microsoft Defender
+
+</td>
+<td align="center" width="50%" bgcolor="#F1EAFE">
+
+<h3>🍎 02. Managing macOS with Jamf Pro</h3>
+
+<img src="https://img.shields.io/badge/JAMF%20PRO-7442C8?style=for-the-badge&logo=jamf&logoColor=white"/>
+
+<br/><br/>
+
+- Automated Device Enrollment
+- Configuration Profiles
+- Restrictions and Policies
+- Smart Groups
+- Compliance Monitoring
+- macOS Updates and Patch Management
+- Application Deployment
+- Jamf Self Service
+- FileVault Management
+- Security Policies
+- Apple Business Manager
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" bgcolor="#E8F5FF">
+
+<h3>📱 03. Managing Mobile Apps with MAM</h3>
+
+<img src="https://img.shields.io/badge/MOBILE%20MANAGEMENT-168ACB?style=for-the-badge&logo=microsoft&logoColor=white"/>
+
+<br/><br/>
+
+- Microsoft Intune MAM
+- iOS and Android Management
+- App Protection Policies
+- Application Configuration Policies
+- Conditional Access
+- Managed Application Deployment
+- Data Protection
+- Mobile Device Compliance
+- BYOD Management
+
+</td>
+<td align="center" width="50%" bgcolor="#FFF0E9">
+
+<h3>⚙️ 04. Scripting & Automation</h3>
+
+<img src="https://img.shields.io/badge/SCRIPTING%20%26%20AUTOMATION-ED795E?style=for-the-badge&logo=powershell&logoColor=white"/>
+
+<br/><br/>
+
+- PowerShell Scripting
+- Microsoft Graph API
+- Intune Automation
+- Proactive Remediations
+- 1E Tachyon / DEX
+- Application Packaging
+- Software Inventory
+- Endpoint Health Monitoring
+- Windows Troubleshooting
+- IT Operations Automation
+
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-# 🗺️ ENGINEERING ROADMAP
+# 🛠️ Technology Stack
 
-<table width="100%" cellpadding="20" cellspacing="8">
-<tr>
-<td bgcolor="#263F62" width="33%">
+### ☁️ Microsoft Cloud & Productivity
 
-### ☁️ CLOUD
+![Azure](https://img.shields.io/badge/Azure-168ACB?style=flat-square&logo=microsoftazure&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Entra_ID-19B8E8?style=flat-square&logo=microsoft&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-7442C8?style=flat-square&logo=microsoftoffice&logoColor=white)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-16AFA9?style=flat-square&logo=microsoft&logoColor=white)
 
-- Azure Administration
-- Microsoft Entra ID
-- Azure Virtual Desktop
-- Cloud Security
-- Cloud Architecture
+### 🖥️ Endpoint & Device Management
 
-</td>
-<td bgcolor="#176B70" width="33%">
+![Intune](https://img.shields.io/badge/Intune-16AFA9?style=flat-square&logo=microsoft&logoColor=white)
+![Jamf Pro](https://img.shields.io/badge/Jamf_Pro-7442C8?style=flat-square&logo=jamf&logoColor=white)
+![MECM](https://img.shields.io/badge/MECM-168ACB?style=flat-square&logo=microsoft&logoColor=white)
+![Windows Autopilot](https://img.shields.io/badge/Windows_Autopilot-19B8E8?style=flat-square&logo=windows11&logoColor=white)
+![Windows 11](https://img.shields.io/badge/Windows_11-168ACB?style=flat-square&logo=windows11&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-7442C8?style=flat-square&logo=apple&logoColor=white)
+![Android](https://img.shields.io/badge/Android-16AFA9?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-071A3D?style=flat-square&logo=apple&logoColor=white)
 
-### 💻 ENDPOINT
+### ⚙️ Scripting & Automation
 
-- Microsoft Intune
-- Windows Autopilot
-- Jamf Pro / macOS
-- MECM / MDM
-- Endpoint Analytics
+![PowerShell](https://img.shields.io/badge/PowerShell-168ACB?style=flat-square&logo=powershell&logoColor=white)
+![Python](https://img.shields.io/badge/Python-F5C66A?style=flat-square&logo=python&logoColor=071A3D)
+![Git](https://img.shields.io/badge/Git-FF856C?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-071A3D?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-19B8E8?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-</td>
-<td bgcolor="#49386D" width="33%">
+### 🔐 Endpoint Security & Digital Experience
 
-### ⚙️ AUTOMATION
-
-- PowerShell
-- Microsoft Graph
-- 1E DEX / Tachyon
-- Security Automation
-- Proactive Remediation
-
-</td>
-</tr>
-</table>
+![Defender](https://img.shields.io/badge/Microsoft_Defender-168ACB?style=flat-square&logo=microsoft&logoColor=white)
+![1E DEX](https://img.shields.io/badge/1E_DEX-16AFA9?style=flat-square)
+![Endpoint Security](https://img.shields.io/badge/Endpoint_Security-7442C8?style=flat-square)
+![AVD](https://img.shields.io/badge/Azure_Virtual_Desktop-19B8E8?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ---
 
-# 🌐 SOCIALS & CONTACT
+# 📂 Featured Projects & Knowledge Base
+
+| Project | Focus Area | Repository |
+|---|---|---|
+| ☁️ Azure Study | Azure learning and technical documentation | [Explore →](https://github.com/Sonbir87/Azure-Study) |
+| ⚙️ PowerShell Automation | Scripting and IT automation | [Explore →](https://github.com/Sonbir87?tab=repositories) |
+| 🖥️ Intune Management | Endpoint policies, applications and remediation | [Explore →](https://github.com/Sonbir87?tab=repositories) |
+| 🍎 Jamf Pro Management | macOS administration and automation | [Explore →](https://github.com/Sonbir87?tab=repositories) |
+| 🔐 Endpoint Security | Security, compliance and device health | [Explore →](https://github.com/Sonbir87?tab=repositories) |
+| 📊 1E DEX Automation | Proactive endpoint experience and remediation | [Explore →](https://github.com/Sonbir87?tab=repositories) |
+
+---
+
+# 📊 GitHub Analytics
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-C9A646?style=for-the-badge&logo=linkedin&logoColor=101827)](https://www.linkedin.com/in/sonbir87/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-C9A646?style=for-the-badge&logo=github&logoColor=101827)](https://github.com/Sonbir87)
-[![Email](https://img.shields.io/badge/Email-Contact-C9A646?style=for-the-badge&logo=gmail&logoColor=101827)](mailto:sonbir87@gmail.com)
+<a href="https://github.com/Sonbir87">
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Sonbir87&show_icons=true&theme=default&hide_border=true&title_color=087D91&icon_color=16C9BD&text_color=071A3D&bg_color=FFF9E9" alt="GitHub Statistics"/>
+</a>
+
+<a href="https://github.com/Sonbir87">
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sonbir87&layout=compact&theme=default&hide_border=true&title_color=7442C8&text_color=071A3D&bg_color=FFF9E9" alt="Most Used Languages"/>
+</a>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Sonbir87&theme=default&hide_border=true&background=FFF9E9&ring=16C9BD&fire=FF856C&currStreakLabel=087D91&sideLabels=071A3D&currStreakNum=071A3D&sideNums=7442C8&dates=087D91" alt="GitHub Contribution Streak"/>
 
 </div>
 
 ---
 
-<table width="100%" border="1" cellpadding="25" cellspacing="0">
-<tr>
-<td bgcolor="#101827" align="center">
+# 🎯 Current Learning & Development Roadmap
 
-<h1>✨ LEARN · DESIGN · AUTOMATE · OPTIMIZE · SECURE</h1>
+| Domain | Learning & Development Focus |
+|---|---|
+| Microsoft Cloud | Azure administration, services and identity |
+| Endpoint Management | Intune, MDM, MAM and compliance |
+| Automation | PowerShell and Microsoft Graph API |
+| macOS Management | Jamf Pro and Apple device administration |
+| Security | Defender, endpoint protection and compliance |
+| Experience Management | 1E DEX and proactive remediation |
+| Virtual Desktop | Azure Virtual Desktop and management |
 
-<h3>Building better digital employee experiences through cloud, endpoint engineering, and automation.</h3>
+---
 
-</td>
-</tr>
-</table>
+# 💡 Engineering Philosophy
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Sonbir87&style=for-the-badge&color=C9A646&label=PROFILE+VIEWS)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:E4FAF7,25:E8F5FF,50:F1EAFE,75:FFF0E9,100:FFF9E9&height=110&text=LEARN%20%E2%86%92%20DESIGN%20%E2%86%92%20AUTOMATE%20%E2%86%92%20OPTIMIZE&fontSize=23&fontColor=071A3D"/>
 
-**© Sonbir Kumar | Azure Cloud · Endpoint Engineering · Automation · Security**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=087D91&center=true&vCenter=true&width=650&lines=Automate+Endpoints.;Secure+Environments.;Enable+Productivity.;Build+Smarter+IT+Experiences." alt="Engineering Philosophy"/>
+
+**Transforming IT operations into smarter, secure and automated experiences.**
+
+Continuous Learning • Practical Engineering • Innovation • Proactive Automation
 
 </div>
+
+---
+
+# 🤝 Connect & Explore
+
+<div align="center">
+
+<a href="https://github.com/Sonbir87">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-071A3D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sonbir87/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-168ACB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Sonbir87&style=for-the-badge&color=16AFA9&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+### Thanks for visiting my engineering portfolio! 👋
+
+**Let's automate, innovate and build better endpoint experiences.**
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16C9BD,20:19B8E8,45:7442C8,70:FF856C,100:F5C66A&height=170&section=footer&animation=fadeIn"/>
